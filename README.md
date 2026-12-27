@@ -9,13 +9,13 @@ Windows · Linux · Retro handhelds
 
 <p align="center"><a href="SCREENSHOTS.md">All screenshots</a> · <a href="#what-you-need">What you need</a> · <a href="#how-to-install">How to install</a> · <a href="#controls">Controls</a> · <a href="#playing-online">Playing online</a> · <a href="Level-Editor-Manual-EN.pdf">Level editor manual</a></p>
 
-## Download v1
+## Download v1.1
 
 | System | Download |
 |---|---|
-| Windows 10 and 11, 64-bit | [claw-reclawed-v1-windows.zip](https://github.com/Axel-NL94/Claw-Reclawed/releases/download/v1/claw-reclawed-v1-windows.zip) |
-| Linux, 64-bit PC | [claw-reclawed-v1-linux.zip](https://github.com/Axel-NL94/Claw-Reclawed/releases/download/v1/claw-reclawed-v1-linux.zip) |
-| Handhelds with PortMaster, such as Anbernic | [claw-reclawed-v1-handheld.zip](https://github.com/Axel-NL94/Claw-Reclawed/releases/download/v1/claw-reclawed-v1-handheld.zip) |
+| Windows 10 and 11, 64-bit | [claw-reclawed-v1.1-windows.zip](https://github.com/Axel-NL94/Claw-Reclawed/releases/download/v1.1/claw-reclawed-v1.1-windows.zip) |
+| Linux, 64-bit PC | [claw-reclawed-v1.1-linux.zip](https://github.com/Axel-NL94/Claw-Reclawed/releases/download/v1.1/claw-reclawed-v1.1-linux.zip) |
+| Handhelds with PortMaster, such as Anbernic | [claw-reclawed-v1.1-handheld.zip](https://github.com/Axel-NL94/Claw-Reclawed/releases/download/v1.1/claw-reclawed-v1.1-handheld.zip) |
 
 You need your own copy of the original game. The game files are not included.
 
