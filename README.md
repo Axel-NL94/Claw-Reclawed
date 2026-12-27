@@ -208,7 +208,7 @@ Can't find a friend's room? Make sure you both have the same version of ReClawed
 
 Thanks to the makers of CrazyHook, whose work inspired so many custom levels. Support for CrazyHook levels in ReClawed is our own work, and they are not involved in this project.
 
-ReClawed is a hobby project by AxelNL, made out of love for this wonderful platformer. It is not affiliated with or endorsed by Monolith Productions or the current rights holders. Captain Claw is copyright © 1997 Monolith Productions, Inc. Its characters, artwork and sounds belong to their respective owners. The screenshots show the original artwork running in ReClawed.
+ReClawed is a hobby project by AxelNL, made out of love for this wonderful platformer. It was developed with the assistance of AI. It is not affiliated with or endorsed by Monolith Productions or the current rights holders. Captain Claw is copyright © 1997 Monolith Productions, Inc. Its characters, artwork and sounds belong to their respective owners. The screenshots show the original artwork running in ReClawed.
 
 A big thank you to Monolith Productions for creating Captain Claw.
 
