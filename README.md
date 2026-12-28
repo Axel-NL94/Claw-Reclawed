@@ -9,13 +9,13 @@ Windows · Linux · Retro handhelds
 
 <p align="center"><a href="SCREENSHOTS.md">All screenshots</a> · <a href="#what-you-need">What you need</a> · <a href="#how-to-install">How to install</a> · <a href="#controls">Controls</a> · <a href="#playing-online">Playing online</a> · <a href="Level-Editor-Manual-EN.pdf">Level editor manual</a></p>
 
-## Download v1.1
+## Download v1.2
 
 | System | Download |
 |---|---|
-| Windows 10 and 11, 64-bit | [claw-reclawed-v1.1-windows.zip](https://github.com/Axel-NL94/Claw-Reclawed/releases/download/v1.1/claw-reclawed-v1.1-windows.zip) |
-| Linux, 64-bit PC | [claw-reclawed-v1.1-linux.zip](https://github.com/Axel-NL94/Claw-Reclawed/releases/download/v1.1/claw-reclawed-v1.1-linux.zip) |
-| Handhelds with PortMaster, such as Anbernic | [claw-reclawed-v1.1-handheld.zip](https://github.com/Axel-NL94/Claw-Reclawed/releases/download/v1.1/claw-reclawed-v1.1-handheld.zip) |
+| Windows 10 and 11, 64-bit | [claw-reclawed-v1.2-windows.zip](https://github.com/Axel-NL94/Claw-Reclawed/releases/download/v1.2/claw-reclawed-v1.2-windows.zip) |
+| Linux, 64-bit PC | [claw-reclawed-v1.2-linux.zip](https://github.com/Axel-NL94/Claw-Reclawed/releases/download/v1.2/claw-reclawed-v1.2-linux.zip) |
+| Handhelds with PortMaster, such as Anbernic | [claw-reclawed-v1.2-handheld.zip](https://github.com/Axel-NL94/Claw-Reclawed/releases/download/v1.2/claw-reclawed-v1.2-handheld.zip) |
 
 You need your own copy of the original game. The game files are not included.
 
@@ -86,7 +86,8 @@ Give the coat, trim, boots, trousers, gold, fur and eyes their own colours. The 
 ## And more
 
 - Xbox controller support, and controls you can change yourself
-- Fullscreen, original proportions or windowed
+- Fullscreen or windowed, up to the full resolution of your screen
+- Stretch the picture, keep the original 4:3 shape, or play pixel perfect
 - **Speedrun mode** with a timer and your best time per level
 - **EXP mode**, just for fun: earn experience up to level 1000
 
@@ -94,7 +95,7 @@ Give the coat, trim, boots, trousers, gold, fur and eyes their own colours. The 
 
 - **Your own copy of Captain Claw.** ReClawed does not include the original game files. It has been tested most with version 1.4.5.4. Other editions should work too, but have been tested less.
 - A PC or a retro handheld that meets the requirements below
-- An internet connection for online play. All players need the same version of ReClawed, and the same original version of the levels you play. If a level is different, the game tells you which one.
+- An internet connection for online play. v1.1 and v1.2 can play together. All players need the same original version of the levels you play. If a level is different, the game tells you which one.
 
 ## Minimum requirements
 
@@ -193,7 +194,7 @@ You do not need an account and there is nothing to set up. See [Privacy](PRIVACY
 - **JOIN FROM LIST** shows the rooms you can join.
 - **JOIN WITH CODE** takes you straight to a friend's room.
 
-Can't find a friend's room? Make sure you both have the same version of ReClawed, shown at the bottom left of the main menu. Rooms from other versions are not shown. Custom levels are sent to players who do not have them, up to 16 MB per level and 64 MB per room.
+Can't find a friend's room? Make sure you both have v1.1 or v1.2. The version is shown at the bottom left of the main menu. Rooms from other versions are not shown. Custom levels are sent to players who do not have them, up to 16 MB per level and 64 MB per room.
 
 ## Help and bug reports
 
