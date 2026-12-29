@@ -9,13 +9,13 @@ Windows · Linux · Retro handhelds
 
 <p align="center"><a href="SCREENSHOTS.md">All screenshots</a> · <a href="#what-you-need">What you need</a> · <a href="#how-to-install">How to install</a> · <a href="#controls">Controls</a> · <a href="#playing-online">Playing online</a> · <a href="Level-Editor-Manual-EN.pdf">Level editor manual</a></p>
 
-## Download v1.2
+## Download v1.2.1
 
 | System | Download |
 |---|---|
-| Windows 10 and 11, 64-bit | [claw-reclawed-v1.2-windows.zip](https://github.com/Axel-NL94/Claw-Reclawed/releases/download/v1.2/claw-reclawed-v1.2-windows.zip) |
-| Linux, 64-bit PC | [claw-reclawed-v1.2-linux.zip](https://github.com/Axel-NL94/Claw-Reclawed/releases/download/v1.2/claw-reclawed-v1.2-linux.zip) |
-| Handhelds with PortMaster, such as Anbernic | [claw-reclawed-v1.2-handheld.zip](https://github.com/Axel-NL94/Claw-Reclawed/releases/download/v1.2/claw-reclawed-v1.2-handheld.zip) |
+| Windows 10 and 11, 64-bit | [claw-reclawed-v1.2.1-windows.zip](https://github.com/Axel-NL94/Claw-Reclawed/releases/download/v1.2.1/claw-reclawed-v1.2.1-windows.zip) |
+| Linux, 64-bit PC | [claw-reclawed-v1.2.1-linux.zip](https://github.com/Axel-NL94/Claw-Reclawed/releases/download/v1.2.1/claw-reclawed-v1.2.1-linux.zip) |
+| Handhelds with PortMaster, such as Anbernic | [claw-reclawed-v1.2.1-handheld.zip](https://github.com/Axel-NL94/Claw-Reclawed/releases/download/v1.2.1/claw-reclawed-v1.2.1-handheld.zip) |
 
 You need your own copy of the original game. The game files are not included.
 
@@ -95,7 +95,7 @@ Give the coat, trim, boots, trousers, gold, fur and eyes their own colours. The 
 
 - **Your own copy of Captain Claw.** ReClawed does not include the original game files. It has been tested most with version 1.4.5.4. Other editions should work too, but have been tested less.
 - A PC or a retro handheld that meets the requirements below
-- An internet connection for online play. v1.1 and v1.2 can play together. All players need the same original version of the levels you play. If a level is different, the game tells you which one.
+- An internet connection for online play. All versions can play together. All players need the same original version of the levels you play. If a level is different, the game tells you which one.
 
 ## Minimum requirements
 
@@ -120,6 +120,8 @@ ReClawed needs the original game files from your own Captain Claw. You can use *
 - **Option B:** the original `CLAW.REZ` file. No unpacking needed.
 
 Look in the folder where Captain Claw is installed to see which one you have. If your `CLAW.REZ` is smaller than 1 KB it is empty, so use the `Assets` folder from that copy. If you have both, ReClawed uses `Assets`.
+
+Is there a `Sounds` folder next to your `CLAW.REZ`? Copy that folder too, or you will only hear music.
 
 **Windows**
 
@@ -194,14 +196,14 @@ You do not need an account and there is nothing to set up. See [Privacy](PRIVACY
 - **JOIN FROM LIST** shows the rooms you can join.
 - **JOIN WITH CODE** takes you straight to a friend's room.
 
-Can't find a friend's room? Make sure you both have v1.1 or v1.2. The version is shown at the bottom left of the main menu. Rooms from other versions are not shown. Custom levels are sent to players who do not have them, up to 16 MB per level and 64 MB per room.
+All versions can play together. The version is shown at the bottom left of the main menu. Custom levels are sent to players who do not have them, up to 16 MB per level and 64 MB per room.
 
 ## Help and bug reports
 
 - **Windows warns about an unknown app:** ReClawed is not digitally signed, so Windows may show this the first time. Only continue if you downloaded the game from this page.
 - **The game cannot find its files:** check that `Assets` or `CLAW.REZ` is in the right place, as shown under [How to install](#how-to-install).
 - **Something goes wrong on a handheld:** look at `log.txt` in `ports/clawreclawed`.
-- **Found a bug?** [Open an issue](https://github.com/Axel-NL94/Claw-Reclawed/issues) and tell us your system, the level and what happened. A screenshot helps. Please do not attach original game files.
+- **Found a bug?** [Open an issue](https://github.com/Axel-NL94/Claw-Reclawed/issues) and tell us your system, the level and what happened. A screenshot helps. Did the game crash? Please attach the newest file from the `CrashLogs` folder. Please do not attach original game files.
 
 ## Good to know
 
